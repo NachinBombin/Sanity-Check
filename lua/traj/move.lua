@@ -618,7 +618,7 @@ local function initialize_wind()
     wind_end_tick         = 0;
 end
 
-local function move_projectiles( ply, mv, cmd, eidx )
+
 local function move_projectiles( ply, mv, cmd, eidx )
     local store = traj_projectile_store[eidx];
     if not store then return; end
